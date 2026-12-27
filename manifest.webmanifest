@@ -1,7 +1,6 @@
 {
-  "name": "Tính điểm bida",
-  "short_name": "Điểm bida",
-  "lang": "vi",
+  "name": "Bida Score",
+  "short_name": "Bida Score",
   "id": "./",
   "start_url": "./",
   "scope": "./",
